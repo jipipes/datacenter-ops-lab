@@ -52,3 +52,12 @@ Each incident is investigated using the following process:
 Work in progress.
 
 All experiments are conducted in isolated personal lab environments. Virtualized and simulated exercises are distinguished from physical server operations.
+
+## Planned Extension: AI Infrastructure
+
+The server, storage, and networking labs provide the foundation for
+operating compute clusters. Future exercises will cover:
+
+- CPU job scheduling and node failure recovery with Slurm
+- Kubernetes Jobs, resource allocation, and workload failure analysis
+- GPU provisioning and workload validation when NVIDIA hardware is available
