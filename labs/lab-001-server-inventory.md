@@ -14,6 +14,10 @@ Ubuntu VM `infra-lab-01`에서 운영체제가 인식하는 CPU, 메모리,
 | 네트워크 | `enp0s3` UP, IPv4 `10.0.2.15/24` | `ip -br addr` |
 | 기본 경로 | `10.0.2.2`를 게이트웨이로 사용, 인터페이스 `enp0s3` | `ip route` |
 
+### 디스크 구성 확인
+
+![lsblk 출력에서 확인한 디스크와 LVM 구성](./images/lab-001-server-inventory.png)
+
 ## 확인한 점
 
 - `lscpu`에서 본 코어 구성은 VM에 제공된 구성이므로 호스트의 물리 코어 수는 호스트에서 확인해야 한다.
