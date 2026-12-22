@@ -1,4 +1,4 @@
-# LAB-000-B · 로컬 실습 환경 구축
+# LAB-000-B: 로컬 실습 환경 구축
 
 - 호스트 환경: Windows 11 / VirtualBox
 - 게스트 OS: Ubuntu Server 26.04.1 LTS
